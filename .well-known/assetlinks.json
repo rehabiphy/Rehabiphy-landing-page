@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.fithabit",
+      "sha256_cert_fingerprints": [
+        "40:E4:2F:C4:30:B6:D7:50:D5:FA:ED:AD:D8:E4:AB:21:18:12:A8:03:41:42:4F:BD:B4:79:1E:74:11:7A:36:9D"
+      ]
+    }
+  }
+]
